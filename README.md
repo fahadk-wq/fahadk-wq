@@ -1,4 +1,4 @@
-# Fahad Alobaid, BDS
+# Fahad Alobaid, BDS، MHI , MSI 
 
 **Dentist & Former Medical Director · Health Informatics · Data Science**
 
