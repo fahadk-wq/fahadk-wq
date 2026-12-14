@@ -29,10 +29,13 @@ I want to build useful healthcare tools that are easy to understand and fit the 
 
 | Project | What I worked on | Tools | Status |
 | --- | --- | --- | --- |
-| [ADA Caries Risk Assessment Tool](https://github.com/fahadk-wq/ada-caries-tool) | A dental questionnaire app that checks for missing answers, calculates caries risk, and explains the result. | Python, Streamlit | Working educational prototype; not clinically validated |
+| ADA Caries Risk Assessment Tool | A dental questionnaire app that checks for missing answers, calculates caries risk, and explains the result. | Python, Streamlit | Working educational prototype; source code private; not clinically validated |
+| [Dental Referral Decision System](https://github.com/fahadk-wq/healthcare-project-portfolio#dental-referral-decision-system) | A project that checks dental referral criteria, explains the result, and shows what information is missing. | Python, Streamlit | Educational prototype; source code private; not clinically validated |
 | [Music Market Simulation](https://github.com/fahadk-wq/music-market-simulation) | Data cleaning, Python data pipelines, dataset preparation, and data checks as part of an eight-team project. | Python, pandas, PyArrow, Git | Public summary of my contribution; team code is private |
 
 The caries tool is for learning and research. It does not replace a dentist's clinical judgment. The Music Market page explains my role separately from the work of the whole team.
+
+The public pages describe my work. Software source code and full project files are kept private.
 
 ## Skills
 
