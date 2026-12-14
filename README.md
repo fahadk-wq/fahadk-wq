@@ -1,4 +1,4 @@
-# Fahad Alobaid, BDS، MHI , MSI 
+# Fahad Alobaid, BDS
 
 **Dentist & Former Medical Director · Health Informatics · Data Science**
 
@@ -29,13 +29,15 @@ I want to build useful healthcare tools that are easy to understand and fit the 
 
 | Project | What I worked on | Tools | Status |
 | --- | --- | --- | --- |
-| ADA Caries Risk Assessment Tool | A dental questionnaire app that checks for missing answers, calculates caries risk, and explains the result. | Python, Streamlit | Working educational prototype; source code private; not clinically validated |
-| [Dental Referral Decision System](https://github.com/fahadk-wq/healthcare-project-portfolio#dental-referral-decision-system) | A project that checks dental referral criteria, explains the result, and shows what information is missing. | Python, Streamlit | Educational prototype; source code private; not clinically validated |
+| [ThirdMolarAI Research Platform](https://github.com/fahadk-wq/thirdmolar-ai-platform) | Building the software foundation for research on third molar surgical complexity: an API, a dashboard, database models, and tests. | Python, FastAPI, Streamlit, SQLAlchemy | Ongoing research prototype; reviewed source available; prediction models are not implemented in this release |
+| [Dental Referral Decision System](https://github.com/fahadk-wq/healthcare-project-portfolio#dental-referral-decision-system) | A project that checks dental referral criteria, explains the result, and shows what information is missing. | Python, Streamlit | Educational prototype; public overview; full source remains private |
+| [ADA Caries Risk Assessment Tool](https://github.com/fahadk-wq/ada-caries-assessment) | A dental questionnaire app that checks missing answers, calculates risk, explains results, and saves responses to Supabase. | Python, Streamlit, Supabase | Working educational prototype; reviewed source public; private connection settings excluded |
+| [Bee Species Prediction — SI 618](https://github.com/fahadk-wq/si618-bee-species-prediction) | Team analysis of bee observations using month, region, and temperature. The available notebook reproduces a test Macro F1 increase from 0.327 to 0.404 after adding temperature. | Python, pandas, scikit-learn, marimo | Completed course milestone; notebook, aggregate data, report, and evaluation available |
 | [Music Market Simulation](https://github.com/fahadk-wq/music-market-simulation) | Data cleaning, Python data pipelines, dataset preparation, and data checks as part of an eight-team project. | Python, pandas, PyArrow, Git | Public summary of my contribution; team code is private |
 
-The caries tool is for learning and research. It does not replace a dentist's clinical judgment. The Music Market page explains my role separately from the work of the whole team.
+The healthcare tools are educational or research prototypes. They have not been clinically validated and do not replace clinical judgment. Team projects are credited separately from my own work.
 
-The public pages describe my work. Software source code and full project files are kept private.
+Reviewed source releases are public where linked above. Patient data, private settings, restricted team files, and proprietary source are excluded.
 
 ## Skills
 
